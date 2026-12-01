@@ -41,7 +41,7 @@ export default function Home() {
       <header className="relative z-10 border-b border-white/10">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
           <a href="#" className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-xl font-bold">N</span>
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-xl font-bold">L</span>
             <span className="text-xl font-bold tracking-tight">LUVAYEN<span className="text-blue-400">.</span></span>
           </a>
 
