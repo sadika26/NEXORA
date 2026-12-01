@@ -1,2 +1,4 @@
 {"timestamp":"00:04:11.265","source":"Server","level":"LOG","message":""}
 {"timestamp":"00:04:23.899","source":"Server","level":"LOG","message":"○ Compiling /page ..."}
+{"timestamp":"00:31:04.732","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:38:36.953","source":"Server","level":"LOG","message":"○ Compiling /services/page ..."}
